@@ -5,11 +5,11 @@ Here I may or may not add info on what this mod contains!
 
 ## Features:
 
-New Multiblock Structures for GT5.
+New Machines & Multiblock Structures for GT5.  
 
-New Machines for GT5.
+This basically equals out to a whole new tier to progress through while trying to to get MAX tier!  
 
-New Items for xcompat between > 20 mods.
+New Items for xcompat between > 20 mods.  
 
 Some handy items, including a 3x3 pickaxe and an axe which cuts entire trees. (Saves using other mods)
 
