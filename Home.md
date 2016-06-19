@@ -8,7 +8,7 @@ New Machines for GT5.
 New Items for xcompat between > 20 mods.
 Some handy items, including a 3x3 pickaxe and an axe which cuts entire trees. (Saves using other mods)
 
-if (Loader.isModLoaded("gregtech") == true ){
+        if (Loader.isModLoaded("gregtech") == true ){
 			Gregtech = true;			
 			totalMods++;
 		}
