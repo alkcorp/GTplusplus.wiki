@@ -1,7 +1,8 @@
 # Welcome to the MiscUtilities wiki!
 
-Here I may or may not add info on what this mod contains!
-[Click here for the downloads page.](https://github.com/draknyte1/MiscUtilities/wiki/Downloads!)
+Here I may or may not add info on what this mod contains!  
+[Click here for the downloads page.](https://github.com/draknyte1/MiscUtilities/wiki/Downloads!)  
+[Feature List](https://github.com/draknyte1/MiscUtilities/wiki/Features)
 
 ## Features:
 
