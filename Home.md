@@ -1,8 +1,8 @@
-Welcome to the MiscUtilities wiki!
+# Welcome to the MiscUtilities wiki!
 
 Here I may or may not add info on what this mod contains!
 
-Features:
+## Features:
 
 New Multiblock Structures for GT5.
 
@@ -12,6 +12,7 @@ New Items for xcompat between > 20 mods.
 
 Some handy items, including a 3x3 pickaxe and an axe which cuts entire trees. (Saves using other mods)
 
+### Mods Supported (There is others, but these are the main ones)
 
         if (Loader.isModLoaded("gregtech") == true ){
 			Gregtech = true;			
