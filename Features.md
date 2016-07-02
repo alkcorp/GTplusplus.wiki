@@ -3,7 +3,7 @@
 ### Gregtech Machines
 + Rocket Engines (High tier single block diesel generators - WIP)
 + Industrial Centrifuge (High Tier Multiblock Centrifuge, for rapid material processing)
-+ Industrial Coke Oven (Because having 20 to run a boiler is no fun)
++ Industrial Coke Oven (Because 20 Coke Ovens/Boiler is no fun, recipes are based on real Coke refinery processes)
 + Iron Blast Furnace (Allows you to skip the bronze one if you've got patience, may be faster than tin hunting)
 + Energy Buffers of all tiers, because battery buffers are portable and hold nothing, seriously!
 + 3 new tiers of Circuits. (Makes recipe creation for late game stuff easier, but not for you)
@@ -15,6 +15,14 @@
 + Introduces Blood Steel (No idea where I was going with this, but it's here now)
 + Adds a secondary Battery alloy, if Gregtech 5u is installed.
 + Adds an alternative way to produce Helium, if Gregtech 5u is installed.
++ Adds Cryotheum Dust & Gelid Cryotheum Fluid, if Thermal Foundation is NOT installed.
++ Adds Pyrotheum Dust & Blazing Pyrotheum Fluid, if Thermal Foundation is NOT installed.
++ Add Blizz Rods & Dust, if Thermal Foundation is NOT installed.
+
+### Misc
++ Adds 3 Bee housing Frames for Forestry if a version > 4 is installed. (Accelerated, Void and Mutagenic Frames)
++ Adds Brewing recipes for Growthcraft Cellar (community edition 2.3.1 and below, I believe)
++ Adds Brewing recipes for Psychidelicraft, if it's installed.
 
 ### Tools
 + Sandstone Hammer - Breaks down Cobble and Sandstone.
