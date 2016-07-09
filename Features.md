@@ -10,6 +10,12 @@
 + 4 new tiers of machine components (Electric Piston/Pump/Motor/etc)
 + Custom Item Casings & GUIs for all machines. (fancy/flash/wow)
 
+## IC2
++ Adds four new Kinetic Windmill/Watermill Rotors, along with respective components.
++ Energetic Alloy, TungstenSteel, Vibrant Alloy, Iridium. (Respective mods required as per material)
++ Adds a Gregtech 5u Extruder shape specifically for Windmill Shafts.
++ Iridium Windmill lasts forever - Feel free to remove or change the recipes up.
+
 ### Materials
 + Adds plates and ingots for various materials to cover missing recipe cases.
 + Introduces Blood Steel (No idea where I was going with this, but it's here now)
