@@ -3,11 +3,16 @@
 ### Gregtech Machines
 + Rocket Engines (High tier single block diesel generators - WIP)
 + Industrial Centrifuge (High Tier Multiblock Centrifuge, for rapid material processing)
++ Industrial Electrolyzer (High Tier Multiblock Electrolyzer, for rapid material processing)
++ Industrial Material Press (High Tier Multiblock Bending Machine, for rapid material processing)
++ Industrial Wire Factory (High Tier Multiblock Wiremill, for rapid material processing)
++ Matter Fabricator (Fancier than Gregs)
 + Industrial Coke Oven (Because 20 Coke Ovens/Boiler is no fun, recipes are based on real Coke refinery processes)
 + Iron Blast Furnace (Allows you to skip the bronze one if you've got patience, may be faster than tin hunting)
 + Energy Buffers of all tiers, because battery buffers are portable and hold nothing, seriously!
 + 3 new tiers of Circuits. (Makes recipe creation for late game stuff easier, but not for you)
 + 4 new tiers of machine components (Electric Piston/Pump/Motor/etc)
++ 1 new tier of Battery (EV)
 + Custom Item Casings & GUIs for all machines. (fancy/flash/wow)
 
 ## IC2
@@ -26,7 +31,8 @@
 + Add Blizz Rods & Dust, if Thermal Foundation is NOT installed.
 
 ### Misc
-+ Adds 3 Bee housing Frames for Forestry if a version > 4 is installed. (Accelerated, Void and Mutagenic Frames)
++ Adds 4 Bee housing Frames for Forestry if a version > 4 is installed. (Accelerated, Working, Void and Mutagenic Frames)
++ Adds the Frames from ExtraBees if it's not installed (Because Binnie doesn't update)
 + Adds Brewing recipes for Growthcraft Cellar (community edition 2.3.1 and below, I believe)
 + Adds Brewing recipes for Psychidelicraft, if it's installed.
 
