@@ -32,7 +32,7 @@
 + Add Blizz Rods & Dust, if Thermal Foundation is NOT installed.
 
 ### Misc
-+ Adds 4 Bee housing Frames for Forestry if a version > 4 is installed. (Accelerated, Working, Void and Mutagenic Frames)
++ Adds 4 Bee housing Frames for Forestry if a version > 4 is installed. (Accelerated, Working, Void and Mutagenic Frames)  
 1 Accelerated: Bees enjoy working for longer.  
 2 Working: Bees enjoy working harder.  
 3 Mutagenic: Bees become VERY inclined to change species/mutate.  
