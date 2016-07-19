@@ -2,11 +2,12 @@
 ---
 ### Gregtech Machines
 + Rocket Engines (High tier single block diesel generators - WIP)
++ Safe Blocks (Protect your things, indestructible too)
 + Industrial Centrifuge (High Tier Multiblock Centrifuge, for rapid material processing)
 + Industrial Electrolyzer (High Tier Multiblock Electrolyzer, for rapid material processing)
 + Industrial Material Press (High Tier Multiblock Bending Machine, for rapid material processing)
 + Industrial Wire Factory (High Tier Multiblock Wiremill, for rapid material processing)
-+ Matter Fabricator (Fancier than Gregs)
++ Multiblock Matter Fabricator (Fancier than Gregs, still sorta WIP)
 + Industrial Coke Oven (Because 20 Coke Ovens/Boiler is no fun, recipes are based on real Coke refinery processes)
 + Iron Blast Furnace (Allows you to skip the bronze one if you've got patience, may be faster than tin hunting)
 + Energy Buffers of all tiers, because battery buffers are portable and hold nothing, seriously!
