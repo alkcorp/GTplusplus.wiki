@@ -1,4 +1,4 @@
-# Welcome to the MiscUtilities wiki!
+# Welcome to the GT++ wiki!
 
 Here I may or may not add info on what this mod contains!  
 I will Happily take the form of code criticism or suggestions in the form of PRs  
