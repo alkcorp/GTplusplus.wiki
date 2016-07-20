@@ -5,6 +5,10 @@ I will Happily take the form of code criticism or suggestions in the form of PRs
 [Click here for the downloads page.](https://github.com/draknyte1/MiscUtilities/wiki/Downloads!)  
 [Feature List](https://github.com/draknyte1/MiscUtilities/wiki/Features)
 
+### Alkaluscraft
+Maybe check out my modpack too? [Click here for some information, at least. ;)](http://mc.alkaluscraft.top/server/ClientDownload.php)
+
+
 ## Features:
 
 New Machines & Multiblock Structures for GT5.  
