@@ -1,6 +1,7 @@
 # Main Features
 ---
 ### Gregtech Machines
++ SUPERCONDUCTIVITY! Experience lossless power transfers when using the new set of SuperConductor Wires and Phase Change Stations to handle your long distance/high capacity EU/t needs.
 + Rocket Engines (High tier single block diesel generators - WIP)
 + Safe Blocks (Protect your things, indestructible too)
 + Industrial Centrifuge (High Tier Multiblock Centrifuge, for rapid material processing)
@@ -29,7 +30,8 @@
 + Adds an alternative way to produce Helium, if Gregtech 5u is installed.
 + Adds Cryotheum Dust & Gelid Cryotheum Fluid, if Thermal Foundation is NOT installed.
 + Adds Pyrotheum Dust & Blazing Pyrotheum Fluid, if Thermal Foundation is NOT installed.
-+ Add Blizz Rods & Dust, if Thermal Foundation is NOT installed.
++ Adds Blizz Rods & Dust, if Thermal Foundation is NOT installed.
++ Adds Energy Crystal, Blood Steel, Staballoy, Tantalloy (60, 61), Bedrockium, Quantum, Potin, Tumbaga, Inconel (625, 690, 792), Tungsten Carbide, Tantalum Carbide, Niobium Carbide, Zirconium, Zirconium Carbide, Stillite, Talonite, Maraging Steel (250, 300, 350), Zeron-100,  Hastelloy (W, X & C276), Incoloy (020, DS, MA956).
 
 ### Misc
 + Adds 4 Bee housing Frames for Forestry if a version > 4 is installed. (Accelerated, Working, Void and Mutagenic Frames)  
@@ -38,8 +40,13 @@
 3 Mutagenic: Bees become VERY inclined to change species/mutate.  
 4 Void: ???  
 + Adds the Frames from ExtraBees if it's not installed (Because Binnie doesn't update)
++ Adds Custom Alveary Blocks (For Frames and Mutations)
 + Adds Brewing recipes for Growthcraft Cellar (community edition 2.3.1 and below, I believe)
 + Adds Brewing recipes for Psychidelicraft, if it's installed.
++ Adds a Universal Battery, for converting RF<>EU in obscure use cases.
++ Adds GT4 Content, such as the personal Cloaking Device.
++ Adds a Powered healing device (Large swarths of EU for minimal hp.)
++ Adds Hot foods, which cool over time. Restoring mre HP the cooler (Sometimes hotter) it is.
 
 ### Tools
 + Sandstone Hammer - Breaks down Cobble and Sandstone.
