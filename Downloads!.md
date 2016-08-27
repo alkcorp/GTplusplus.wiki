@@ -17,4 +17,4 @@ V1.4.3.13.2 Hotfix
 + Added nice tooltips to 95% of this mods content, let me know what I missed.
 + Actually added a config file.
 
-# [CLICK HERE TO DOWNLOAD](https://github.com/draknyte1/MiscUtilities/releases/tag/1.4.3.13.2-release)
+# [CLICK HERE TO DOWNLOAD](https://github.com/draknyte1/MiscUtilities/releases/latest)
