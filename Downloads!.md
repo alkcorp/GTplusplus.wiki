@@ -1,10 +1,9 @@
 ## Here you can find the latest release versions  
 Latest always available in the builds folder on Github - [HERE](https://github.com/draknyte1/MiscUtilities/tree/master/build/libs).
 
-## Public Recommended Build - v1.4.3.13.1
-
-V1.4.3.13.1 Hotfix
-$ Fixed an Issue with the latest version of GT, hopefully.   
+## Public Recommended Build - v1.4.3.13.1  
+V1.4.3.13.1 Hotfix  
+$ Fixed an Issue with the latest version of GT, hopefully.     
 
 $ Fixed a player owned locking exploit.
 + Added two custom Alveary blocks (Disabled by default in the config, do not work properly yet.)
