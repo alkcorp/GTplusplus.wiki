@@ -1,5 +1,5 @@
 ## Download  
-[Download Recommended](https://github.com/draknyte1/GTplusplus/wiki/Downloads!#click-here-to-download)
+[Recommended Version](https://github.com/draknyte1/GTplusplus/wiki/Downloads!#click-here-to-download)
 
 ### Features
 [GT++](https://github.com/draknyte1/GTplusplus/wiki/Features#gt-1)  
