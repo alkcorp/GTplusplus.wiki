@@ -26,7 +26,7 @@
 12  -  Niobium Carbide,  
 13  -  Zirconium,  
 14  -  Zirconium Carbide,  
-15  -  Stillite, 
+15  -  Stillite,  
 16  -  Talonite,  
 17  -  Maraging Steel (250, 300, 350),  
 18  -  Zeron-100,  
