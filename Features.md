@@ -51,4 +51,21 @@
 ### Tools
 + Sandstone Hammer - Breaks down Cobble and Sandstone.
 + Tunnel Digger - A 3x3 pickaxe substitute.
-+ Tree Feller (Or whatever I called it) - Cuts down most trees and their branches. (Will happily add more tree support)
++ Tree Feller (Or whatever I called it) - Cuts down most trees and their branches. (Will happily add more tree support)  
+
+# Upcoming Features (Probably in dev. versions if you want to test)  
++ Super Conductive Wire  
++ Super Conductor Power Nodes (Since the default GT machines are lossy regardless of cable)  
++ Power Sub-Station (Variable voltage, 3 in, 3 out power storage multiblock)  
++ New Nuclear Power Systems  
++ New Nuclear Fuels  
++ New Recipes to make Fuels  
++ New Backpack items  
++ New Custom Fluid Pipes for GT to suit Nuclear applications  
++ New Radioactive Materials  
++ More New Materials  
++ Better GT 5.9 Support  
++ More x-mod compat  
++ Added fluid cells through IC2 for every new fluid I made  
++ Add a Chemical Dehydrator Machine for new recipes (EV-ZPM tiers)  
++ Multipickaxes like the Tunnel Digger, just for lower tiers and from lots more materials  
