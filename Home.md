@@ -94,3 +94,28 @@ Some handy items, including a 3x3 pickaxe and an axe which cuts entire trees. (S
 			Psychedelicraft  = true;
 			totalMods++;
 		}
+        if (Loader.isModLoaded("ImmersiveEngineering") == true){
+			ImmersiveEngineering  = true;
+			Utils.LOG_INFO("Components enabled for: ImmersiveEngineering");
+			totalMods++;
+		}
+		if (Loader.isModLoaded("ExtraBees") == true){
+			ExtraBees  = true;
+			Utils.LOG_INFO("Components enabled for: ExtraBees");
+			totalMods++;
+		}
+		if (Loader.isModLoaded("ThermalFoundation") == false){
+			ThermalFoundation  = false;
+			Utils.LOG_INFO("Components enabled for: ThermalFoundation - This feature will disable itself if you add TF.");
+			totalMods++;
+		}
+		else if (Loader.isModLoaded("ThermalFoundation") == true){
+			ThermalFoundation  = true;
+			Utils.LOG_INFO("Components disabled for: ThermalFoundation - This feature will enable itself if you remove TF.");
+			//totalMods++;
+		}
+		if (Loader.isModLoaded("ihl") == true){
+			IHL  = true;
+			Utils.LOG_INFO("Components enabled for: IHL");
+			totalMods++;
+		}  
