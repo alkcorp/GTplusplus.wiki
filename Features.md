@@ -1,5 +1,5 @@
 # Main Features
-[Click here for Upcoming/Dev Features](https://github.com/draknyte1/MiscUtilities/wiki/Downloads!)
+[Click here for Upcoming/Dev Features](https://github.com/draknyte1/GTplusplus/wiki/Features#upcoming-features-probably-in-dev-versions-if-you-want-to-test)
 ---
 ### Gregtech Machines
 + SUPERCONDUCTIVITY! Experience lossless power transfers when using the new set of SuperConductor Wires and Phase Change Stations to handle your long distance/high capacity EU/t needs.
