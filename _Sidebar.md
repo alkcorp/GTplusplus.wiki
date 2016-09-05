@@ -1,3 +1,6 @@
+## Download  
+[Download Recommended](https://github.com/draknyte1/GTplusplus/wiki/Downloads!#click-here-to-download)
+
 ### Features
 [GT++](https://github.com/draknyte1/GTplusplus/wiki/Features#gt-1)  
 [Gregtech](https://github.com/draknyte1/GTplusplus/wiki/Features#gregtech)  
@@ -21,3 +24,6 @@
 [Simply Jetpacks](https://github.com/draknyte1/GTplusplus/wiki/Features#simply-jetpacks)  
 [RFtools](https://github.com/draknyte1/GTplusplus/wiki/Features#rftools)  
 [CoFHCore](https://github.com/draknyte1/GTplusplus/wiki/Features#cofhcore)  
+
+[Upcoming/Dev Features](https://github.com/draknyte1/GTplusplus/wiki/Features#upcoming-features-probably-in-dev-versions-if-you-want-to-test)  
+
