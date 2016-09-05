@@ -4,6 +4,7 @@
 --- 
 
 ## GT++
+### **Does NOT add in any new world-generation for ANYTHING.**  
 + Adds plates and ingots for various materials to cover missing recipe cases.
 + Adds a Universal Battery, for converting RF<>EU in obscure use cases.
 + Adds a Powered healing device (Large swarths of EU for minimal hp. w.i.p.)
