@@ -3,7 +3,7 @@
 [Click here for Upcoming/Dev Features](https://github.com/draknyte1/GTplusplus/wiki/Features#upcoming-features-probably-in-dev-versions-if-you-want-to-test)  
 --- 
 
-## GT++
+# GT++
 ### **Does NOT add in any new world-generation for ANYTHING.**  
 + Adds plates and ingots for various materials to cover missing recipe cases.
 + Adds a Universal Battery, for converting RF<>EU in obscure use cases.
@@ -34,25 +34,32 @@
 19  -  Hastelloy (W, X & C276),  
 20  -  Incoloy (020, DS, MA956)  
 
-## Gregtech  
-+ SUPERCONDUCTIVITY! Experience lossless power transfers when using the new set of SuperConductor Wires and Phase Change Stations to handle your long distance/high capacity EU/t needs.
-+ Rocket Engines (High tier single block diesel generators - WIP)
-+ Safe Blocks (Protect your things, indestructible too)
-+ Industrial Centrifuge (High Tier Multiblock Centrifuge, for rapid material processing)
-+ Industrial Electrolyzer (High Tier Multiblock Electrolyzer, for rapid material processing)
-+ Industrial Material Press (High Tier Multiblock Bending Machine, for rapid material processing)
-+ Industrial Wire Factory (High Tier Multiblock Wiremill, for rapid material processing)
-+ Multiblock Matter Fabricator (Fancier than Gregs, still sorta WIP)
-+ Industrial Coke Oven (Because 20 Coke Ovens/Boiler is no fun, recipes are based on real Coke refinery processes)
-+ Iron Blast Furnace (Allows you to skip the bronze one if you've got patience, may be faster than tin hunting)
-+ Energy Buffers of all tiers, because battery buffers are portable and hold nothing, seriously!
+# Gregtech   
+### Machines  (There are multiple tiers of these)
++ Rocket Engines (single block diesel generators for higher tiers)  
++ Safe Blocks (Protect your things, indestructible too)  
++ Energy Buffers, because battery buffers are portable and hold nothing, seriously! 
++ 4 Tiers of Chemical Dehydrators, for processing materials for nuclear fuel.  
++ Fluid Storage Tanks, not quite as large as Quantum, but far cheaper. 
++ SUPERCONDUCTIVITY! Experience lossless power transfers when using the new set of SuperConductor Wires and Phase Change Stations to handle your long distance/high capacity EU/t needs.  
+
+### MultiBlocks  
++ Industrial Centrifuge (High Tier Multiblock Centrifuge, for rapid material processing)  
++ Industrial Electrolyzer (High Tier Multiblock Electrolyzer, for rapid material processing)  
++ Industrial Material Press (High Tier Multiblock Bending Machine, for rapid material processing)  
++ Industrial Wire Factory (High Tier Multiblock Wiremill, for rapid material processing)  
++ Industrial Coke Oven (Because 20 Coke Ovens/Boiler is no fun, recipes are based on real Coke refinery processes)  
++ Iron Blast Furnace (Allows you to skip the bronze one if you've got patience, may be faster than tin hunting)  
++ Multiblock Matter Fabricator (Fancier than Gregs)  
+
+### Items  
 + 3 new tiers of Circuits. (Makes recipe creation for late game stuff easier, but not for you)
 + 4 new tiers of machine components (Electric Piston/Pump/Motor/etc) (If Gt 5.8 is loaded)
 + 1 new tier of Battery (EV)
 + Custom Item Casings & GUIs for all machines. (fancy/flash/wow)
 + Adds a secondary Battery alloy.
 + Adds an alternative way to produce Helium.
-+ Adds Gregtech 4 Content; the Personal Cloaking Device.  
++ Adds Gregtech 4 Content; the Personal Cloaking Device. 
 
 ## IC2
 + Adds four new Kinetic Windmill/Watermill Rotors, along with respective components.
