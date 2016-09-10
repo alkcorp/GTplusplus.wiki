@@ -31,7 +31,7 @@
 16  -  Talonite,  
 17  -  Maraging Steel (250, 300, 350),  
 18  -  Zeron-100,  
-19  -  Hastelloy (W, X & C276),  
+19  -  Hastelloy (N, W, X & C276),  
 20  -  Incoloy (020, DS, MA956)  
 
 # Gregtech   
