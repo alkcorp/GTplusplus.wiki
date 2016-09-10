@@ -84,7 +84,8 @@
 + Adds recipes using shards.
 
 ## Growthcraft
-+ Adds Brewing recipes for Growthcraft Cellar (community edition 2.3.1 and below, I believe)
++ Adds Brewing recipes for Growthcraft Cellar (community edition 2.3.1 and below, I believe)  
++ Adds multiple kinds of fish and treasure to the fish traps. (Has a soft dependency on HarvestCraft, but still works fine without it) 
 
 ## Forestry
 + Adds Custom Alveary Blocks (For Frames and Mutations)
@@ -158,5 +159,4 @@
 + Better GT 5.9 Support  
 + More x-mod compat  
 + Added fluid cells through IC2 for every new fluid I made  
-+ Add a Chemical Dehydrator Machine for new recipes (EV-ZPM tiers)  
 + Multipickaxes like the Tunnel Digger, just for lower tiers and from lots more materials  
