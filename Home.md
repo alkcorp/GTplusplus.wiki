@@ -5,7 +5,8 @@ Any bugs/issues or mod ideas/suggestions, please submit here as issues.
 
 ## Download  
 [Recommended Version](https://github.com/draknyte1/GTplusplus/wiki/Downloads!#click-here-to-download)  
-### **Please Remember this mod Actually requires GT5.xx - Versions 5.7.x to latest 5.9.x are supported**
+### **Please Remember this mod Actually requires GT5.xx  
+Versions 5.7.x to latest 5.9.x are supported**  
 
 ### Features
 [GT++](https://github.com/draknyte1/GTplusplus/wiki/Features#gt-1)  
