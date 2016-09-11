@@ -3,12 +3,12 @@
 I will Happily take the form of code criticism or suggestions in the form of PRs,  
 Any bugs/issues or mod ideas/suggestions, please submit here as issues.
 
-## Download  
+# Download  
 [Recommended Version](https://github.com/draknyte1/GTplusplus/wiki/Downloads!#click-here-to-download)  
-### **Please Remember this mod Actually requires GT5.xx**  
-### **Versions 5.7.x to latest 5.9.x are supported**  
+**Please Remember this mod Actually requires GT5.xx**  
+**Versions 5.7.x to latest 5.9.x are supported**  
 
-### Features
+## Features
 [GT++](https://github.com/draknyte1/GTplusplus/wiki/Features#gt-1)  
 [Gregtech](https://github.com/draknyte1/GTplusplus/wiki/Features#gregtech)  
 [IC2exp](https://github.com/draknyte1/GTplusplus/wiki/Features#ic2)  
