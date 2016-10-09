@@ -1,6 +1,9 @@
 ## Download  
 [Recommended Version](https://github.com/draknyte1/GTplusplus/wiki/Downloads!#click-here-to-download)
 
+### Permissions  
+[Modpack Permissions](https://github.com/draknyte1/GTplusplus/issues/24#issuecomment-252458551)  
+
 ### Features
 [GT++](https://github.com/draknyte1/GTplusplus/wiki/Features#gt-1)  
 [Gregtech](https://github.com/draknyte1/GTplusplus/wiki/Features#gregtech)  
