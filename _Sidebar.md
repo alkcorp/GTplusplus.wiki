@@ -1,5 +1,5 @@
 ## Download  
-[Recommended Version](https://github.com/draknyte1/GTplusplus/wiki/Downloads!#click-here-to-download)
+[Recommended Version](http://curse.com/project/252448)
 
 ### Permissions  
 [Modpack Permissions](https://github.com/draknyte1/GTplusplus/issues/24#issuecomment-252458551)  
