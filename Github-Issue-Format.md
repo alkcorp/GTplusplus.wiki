@@ -1,4 +1,6 @@
-So, when you're looking to submit bug reports for GT++, please adhere to these guidelines for the issue you create, otherwise It will probably go ignored.
+So, when you're looking to submit bug reports for GT++, please adhere to these guidelines for the issue you create, otherwise It will probably go ignored.  
+  
+[Click here to create a new issue for GT++](https://github.com/draknyte1/GTplusplus/issues)
   
 ---  
   
