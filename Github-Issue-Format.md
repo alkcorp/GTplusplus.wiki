@@ -10,7 +10,7 @@ E.G. - GT++ Alveary Frame Blocks do not work [v1.5.0-alpha]
 ---  
   
 ISSUE CONTENT;  
-Gregtech and IC2 version.
+Gregtech and IC2 version.  
 Describe what you were doing when the issue happened.  
 Can you make it happen again?  
 Was it single-player or on a server?  
