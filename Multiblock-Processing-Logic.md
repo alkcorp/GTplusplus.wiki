@@ -36,4 +36,8 @@ Now, we GT overclock from these base numbers as many times as possible:
 ## Math SpreadSheet  
 
 https://docs.google.com/spreadsheets/d/1eBN5aJf53Quo_nvxFc9DMtu8WIRgd3cm5vMZJxLY38Q/edit?usp=drivesdk  
-> I think all the GT++ ones are right. You can change times and eu/t values for them just fine though. Also, if they ever get faster than an opperation/s, that's because I haven't added a check for that yet. But for HV stuff, it should work fine. - 0lafe
+> I think all the GT++ ones are right. You can change times and eu/t values for them just fine though. Also, if they ever get faster than an opperation/s, that's because I haven't added a check for that yet. But for HV stuff, it should work fine. - 0lafe  
+
+
+Credits to @0lafe for the spreadsheet.  
+Credits to @Prewf for writing this information https://github.com/draknyte1/GTplusplus/issues/305#issuecomment-396319958.  
