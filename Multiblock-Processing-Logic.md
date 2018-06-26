@@ -1,3 +1,4 @@
+## General Information  
 GT++ machines can have EU_DISCOUNT ("only uses x% of the eu/t normally required"), MAX_PARALLEL ([your tier] * [# parallel items per tier]), and SPEED_BOOST ("x% faster than using single block blah blah"). 
 
 First, apply EU_DISCOUNT to the recipe's EU/t value. Call this value x.  
@@ -30,7 +31,9 @@ Now, we GT overclock from these base numbers as many times as possible:
 157286.4 eu/t, 1.25 seconds, UV tier
 ```
 
-1.25s = 25 ticks like you were seeing in your test. If you had gone one tier up more, you would've noticed that the recipe time wouldn't go below 1 second, but anyways that doesn't apply here.
+1.25s = 25 ticks like you were seeing in your test. If you had gone one tier up more, you would've noticed that the recipe time wouldn't go below 1 second, but anyways that doesn't apply here.  
 
+## Math SpreadSheet  
 
-Credits to @Prewf for writing this information https://github.com/draknyte1/GTplusplus/issues/305#issuecomment-396319958.
+https://docs.google.com/spreadsheets/d/1eBN5aJf53Quo_nvxFc9DMtu8WIRgd3cm5vMZJxLY38Q/edit?usp=drivesdk  
+> I think all the GT++ ones are right. You can change times and eu/t values for them just fine though. Also, if they ever get faster than an opperation/s, that's because I haven't added a check for that yet. But for HV stuff, it should work fine. - 0lafe
