@@ -14,7 +14,8 @@ Assuming a new recipe EU/t value of TOTAL_EU_PER_TICK, try to GT overclock as ma
 Applying this all to your case:  
 ```
 Large Thermal Centrifuge:   
-80% eu discount, 8 items per tier, and 150% faster. You are doing a recipe that is 48eu/t and 25 seconds long.
+80% eu discount, 8 items per tier, and 150% faster. 
+You are doing a recipe that is 48eu/t and 25 seconds long.
 
 So we have MAX_PARALLEL = 64, EU_DISCOUNT = 0.8, SPEED_BOOST = 0.4
 x = 38.4 eu/t
